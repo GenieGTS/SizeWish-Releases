@@ -6,7 +6,7 @@ SizeWish is a collection of tools made to make changing size as easy and immersi
 
 There is a lot to look at, so please take your time to get acquainted. You can use `/wish help` to get started with the commands or browse the `/wish` panel and settings.
 
-[VIDEO]
+https://github.com/user-attachments/assets/c210fc8f-c376-47fb-8627-7fb28a2d5280
 
 ## Requirements
 SizeWish requires [Penumbra](https://github.com/xivdev/Penumbra) and [Simple Heels](https://github.com/Caraxi/SimpleHeels) to function fully, as it utilizes temporary mods and temporary offsets. Its sync also requires any Mare-offshoot sync plugin to sync with others.
