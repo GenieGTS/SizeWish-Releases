@@ -1,0 +1,35 @@
+[
+  {
+    "Author": "GenieGTS",
+    "Name": "SizeWish",
+    "InternalName": "SizeWish",
+    "Punchline": "What will your SizeWish be?",
+    "Description": "SizeWish is a collection of tools made to make changing size as easy and immersive as possible, through a combination of quality of life features, bug fixes, and synced interactions with others and the environment.\n\nThere is a lot to look at, so please take your time to get acquainted. You can use /wish help to get started with the commands or browse the /wish panel and settings.\n\nSizeWish requires Penumbra and Simple Heels to function fully, as it utilizes temporary mods and temporary offsets, and its sync also requires any Mare-offshoot sync plugin to sync with others.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "height",
+      "size",
+      "giant",
+      "stomps",
+      "grow",
+      "shrink"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "AssemblyVersion": "1.0.0.0",
+    "TestingAssemblyVersion": "1.0.0.0",
+    "TestingDalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798748671,
+    "DownloadLinkInstall": "https://github.com/GenieGTS/SizeWish-Releases/releases/download/v1.0.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/GenieGTS/SizeWish-Releases/releases/download/v1.0.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/GenieGTS/SizeWish-Releases/releases/download/v1.0.0.0/latest.zip",
+    "RepoUrl": "https://github.com/GenieGTS/SizeWish-Releases"
+  }
+]
